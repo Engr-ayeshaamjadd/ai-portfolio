@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Montserrat',sans-serif;}
+body{background:#0f111a;color:#e0e0e0;scroll-behavior:smooth;}
+a{text-decoration:none;color:inherit;}
+
+header{
+  position:fixed; top:0; left:0; width:100%;
+  padding:18px 80px;
+  background:rgba(5,8,22,0.85);
+  backdrop-filter: blur(10px);
+  display:flex;justify-content:space-between;align-items:center;
+  z-index:1000;
+}
+header h1{color:#38bdf8;font-size:26px;font-weight:700;letter-spacing:1px;}
+nav a{margin-left:30px;text-decoration:none;color:#cbd5f5;font-weight:500;transition:0.3s;}
+nav a:hover{color:#38bdf8;}
+
+/* Hero Section */
+.hero{
+  min-height:100vh;
+  display:flex; flex-direction:column; justify-content:center; align-items:center;
+  text-align:center;
+  background:linear-gradient(135deg,#1e3a8a,#0f172a);
+  padding:120px 20px 60px;
+}
+.hero h2{font-size:56px;line-height:1.2;margin-bottom:20px;}
+.hero span{color:#38bdf8;}
+.hero p{font-size:18px;color:#cbd5f5;line-height:1.8;margin-bottom:35px;max-width:800px;}
+.hero button{
+  padding:15px 40px;border:none;border-radius:30px;
+  background:linear-gradient(135deg,#38bdf8,#6366f1);
+  color:#020617;font-weight:600;font-size:16px;
+  cursor:pointer;box-shadow:0 0 25px #38bdf866;transition:0.3s;
+}
+.hero button:hover{transform:translateY(-4px);}
+
+/* AI Focus Areas Horizontal Grid */
+.focus-areas{
+  display:flex; justify-content:center; flex-wrap:wrap; gap:25px; margin-top:50px;
+}
+.focus-areas .card{
+  background:#1a1c2a; padding:25px 20px; border-radius:14px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.6); width:180px;
+  display:flex; flex-direction:column; align-items:center; transition:0.3s;
+}
+.focus-areas .card:hover{transform:translateY(-6px); box-shadow:0 20px 40px rgba(0,0,0,0.7);}
+.focus-areas .icon{
+  width:60px; height:60px; border-radius:50%;
+  background:linear-gradient(135deg,#4f46e5,#6366f1);
+  display:flex; align-items:center; justify-content:center;
+  font-size:24px; font-weight:700; color:white; margin-bottom:12px;
+}
+.focus-areas h4{color:#4f46e5; font-size:18px; margin-bottom:6px; text-align:center;}
+
+/* Sections */
+section{padding:90px 80px;}
+section h3{text-align:center;font-size:38px;margin-bottom:60px;color:#38bdf8;}
+.grid{
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:40px; max-width:1200px; margin:auto;
+}
+.card{
+  background:#1a1c2a; padding:30px; border-radius:14px;
+  box-shadow:0 15px 35px rgba(0,0,0,0.6);
+  display:flex; flex-direction:column; align-items:center; transition:0.3s;
+}
+.card:hover{transform:translateY(-8px); box-shadow:0 25px 50px rgba(0,0,0,0.7);}
+.card .icon{
+  width:80px; height:80px; border-radius:50%;
+  background:linear-gradient(135deg,#4f46e5,#6366f1);
+  display:flex; align-items:center; justify-content:center;
+  font-size:28px; font-weight:700; color:white; margin-bottom:15px;
+}
+.card h4{color:#4f46e5;font-size:20px;margin-bottom:10px;}
+.card p{text-align:center;color:#cbd5f5;font-size:15px;line-height:1.7;}
+
+.contact{text-align:center;font-size:18px;color:#cbd5f5;line-height:2;}
+footer{background:#020617;color:#94a3b8;text-align:center;padding:25px;font-size:14px;border-top:1px solid #1e293b;}
+
+@media(max-width:900px){
+  .hero{padding-top:160px;}
+  header,section{padding:20px;}
+  .focus-areas{justify-content:center;}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>AI PORTFOLIO</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+  <h2>Exploring <span>Artificial Intelligence</span><br>Through Real Projects</h2>
+  <p>I Ayesha Amjad, an AI-focused student passionate about machine learning, deep learning, and intelligent systems. I enjoy transforming data into meaningful insights and impactful applications.</p>
+  <button>View My Research</button>
+
+  <!-- AI Focus Areas -->
+  <div class="focus-areas">
+    <div class="card"><div class="icon">🤖</div><h4>Machine Learning</h4></div>
+    <div class="card"><div class="icon">🧠</div><h4>Deep Learning</h4></div>
+    <div class="card"><div class="icon">📷</div><h4>Computer Vision</h4></div>
+    <div class="card"><div class="icon">💻</div><h4>AI Web Apps</h4></div>
+    <div class="card"><div class="icon">🩺</div><h4>AI in Healthcare</h4></div>
+  </div>
+</section>
+
+<!-- About Me -->
+<section id="about">
+  <h3>About Me</h3>
+  <div class="grid">
+    <div class="card">
+      <div class="icon">👩‍💻</div>
+      <h4>Who I Am</h4>
+      <p>I am an AI enthusiast with hands-on experience in model training, data preprocessing, and real-world AI problem solving. My work focuses on building intelligent systems that assist decision-making and improve user experience.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🎯</div>
+      <h4>My Mission</h4>
+      <p>To create reliable and impactful AI solutions that transform data into actionable insights and enhance user experience in real-world applications.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+  <h3>AI Skills</h3>
+  <div class="grid">
+    <div class="card"><div class="icon">🐍</div><h4>Python</h4><p>Programming and scripting for AI applications.</p></div>
+    <div class="card"><div class="icon">🤖</div><h4>Machine Learning</h4><p>Model training, evaluation, and optimization.</p></div>
+    <div class="card"><div class="icon">🧠</div><h4>Deep Learning</h4><p>CNNs, RNNs, and neural network architectures.</p></div>
+    <div class="card"><div class="icon">📷</div><h4>Computer Vision</h4><p>Image classification, object detection, and medical image analysis.</p></div>
+    <div class="card"><div class="icon">⚙️</div><h4>TensorFlow/Keras</h4><p>Deep learning frameworks and model deployment.</p></div>
+    <div class="card"><div class="icon">🌐</div><h4>AI Deployment</h4><p>Integrating models into web applications.</p></div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+  <h3>AI Projects</h3>
+  <div class="grid">
+    <div class="card"><div class="icon">PS</div><h4>Psoriasis Detection System</h4><p>AI-powered skin disease detection using CNN and MobileNetV2 with severity classification.</p></div>
+    <div class="card"><div class="icon">IC</div><h4>Image Classification Model</h4><p>Deep learning image classifier trained and evaluated on custom datasets.</p></div>
+    <div class="card"><div class="icon">WA</div><h4>AI Web Application</h4><p>Flask-based web app integrating trained AI models for real-time predictions.</p></div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <h3>Contact</h3>
+  <div class="contact">
+    Email: ayeshaamjad936@gmail.com<br>
+    LinkedIn | GitHub | Research Profile
+  </div>
+</section>
+
+<footer>
+  © 2025 Ayesha Amjad | AI Portfolio
+</footer>
+
+</body>
+</html>
